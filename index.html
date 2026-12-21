@@ -7,14 +7,16 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h2>Pilote de drone agricole</h2>
+  
       <form action="inscription.php" method="post">
-        <label for="nom">nom:</label><br>
+        <fieldset>
+          <legend>Pilote de drone agricole</legend>
+          <label for="nom">nom:</label><br>
         <input type="text" id="nom" name="nom" size="30" placeholder="EX: Ahlala" autofocus required><br>
         <label for="CMC Guelmim">CMC Guelmim:</label><br>
         <input type="text" name="CMC Guelmim" value=" centre CMC Guelmim" readonly><br>
         <label for="matricule">matricule:</label><br>
-        <input type="number" id="matricule" name="matricule" placeholder="EX: ALA-07 " ><br>
+        <input type="number" id="matricule" name="matricule" pattern="[A-Z]{3}-[0-9]{2}" titel="3 majuscules, un tiret, 2 chiffres." placeholder="EX: ALA-07 " ><br>
        <label for=" email"> email:</label><br>
         <input type=" email" name="email" id="email" minlength="8" maxlength="16" required><br>
         <label for="tel"> téléphones:</label><br>
@@ -39,16 +41,10 @@
         <label for="motivation">motivation:</label><br>
         <textarea name="motivation" rows="5" cols="50" minlength="35" maxlength="300"required></textarea><br>
         <input type="submit" value="envoyer"><br>
-        <input type="reset" value="reintialiser"><br>
-        
-        
-        
-        
-        
-        
-        
-        
-      </form>
+        <input type="reset" value="reintialiser"><br> 
 
+          
+        </fieldset>
+      </form>
 </body>
 </html>
