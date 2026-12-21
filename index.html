@@ -11,29 +11,35 @@
       <form action="inscription.php" method="post">
         <label for="nom">nom:</label><br>
         <input type="text" id="nom" name="nom" size="30" placeholder="EX: Ahlala" autofocus required><br>
-        <label for="CMC Guelmim">CMC Guelmim</label><br>
+        <label for="CMC Guelmim">CMC Guelmim:</label><br>
         <input type="text" name="CMC Guelmim" value=" centre CMC Guelmim" readonly><br>
-        <label for="matricule">matricule</label><br>
+        <label for="matricule">matricule:</label><br>
         <input type="number" id="matricule" name="matricule" placeholder="EX: ALA-07 " ><br>
-       <label for=" email"> email</label><br>
+       <label for=" email"> email:</label><br>
         <input type=" email" name="email" id="email" minlength="8" maxlength="16" required><br>
-        <label for="tel"> téléphones</label><br>
+        <label for="tel"> téléphones:</label><br>
         <input type="tel" id="tel" name="tel" placeholder="EX:06-12-34-56-78 (ou 07) "required><br>
-        <label for="date">la date de naissance</label><br>
+        <label for="date">la date de naissance:</label><br>
         <input type="date" id="date" name="date" required><br>
-        <label for="checkbox">Sexe</label><br>
+        <label for="checkbox">Sexe:</label><br>
         <input type="checkbox" id="Sexe" name="Sexe" value="femme" required>femme<br>
         <input type="checkbox" id="Sexe" name="Sexe" value="Homme" required>Homme<br>
-        <label for="Niveau">Niveau</label><br>
+        <label for="Niveau">Niveau:</label><br>
         <select name="Niveau">
           <option value="Qualification">Qualification</option>
            <option value="Technicien">Technicien</option>
            <option value="Technicien specialise">Technicien specialise</option>
         </select><br>
-        <label for=" modules"> modules</label><br>
+        <label for=" modules"> modules:</label><br>
         <input type="checkbox" id="modules" name="modules" value="pilotage" required>pilotage<br>
         <input type="checkbox" id="modules" name="modules" value="cartographie" required>cartographie<br>
         <input type="checkbox" id="modules" name="modules" value=" maintenance" required> maintenance<br>
+        <label fot="CIN et diplomr">CIN et diplomr:</label><br>
+        <input type="file" name="docs" multiple required><br>
+        <label for="motivation">motivation:</label><br>
+        <textarea name="motivation" rows="5" cols="50" minlength="35" maxlength="300"required></textarea><br>
+        <input type="submit" value="envoyer"><br>
+        <input type="reset" value="reintialiser"><br>
         
         
         
